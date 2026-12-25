@@ -4,7 +4,9 @@
 
 Five landmarks of Istanbul with a photo, a short history, a map and directions. Written in Swift with UIKit and MapKit.
 
-<!-- shots -->
+| Landmarks | A landmark |
+| :---: | :---: |
+| <img src="docs/screenshots/landmarks.png" width="220" alt="Landmarks"> | <img src="docs/screenshots/landmark.png" width="220" alt="A landmark"> |
 
 ## How it works
 
