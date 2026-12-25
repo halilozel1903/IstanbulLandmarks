@@ -1,69 +1,39 @@
-//
-//  DetailViewController.swift
-//  IstanbulLandmarks
-//
-//  Created by Halil Özel on 1.03.2020.
-//  Copyright © 2020 Halil Özel. All rights reserved.
-//
-
-import UIKit
 import MapKit
+import UIKit
 
 class DetailViewController: UIViewController {
-    
-    
     @IBOutlet weak var detailImage: UIImageView!
     @IBOutlet weak var detailTitle: UILabel!
     @IBOutlet weak var detailDescription: UITextView!
     @IBOutlet weak var detailMapView: MKMapView!
-    
-    var sentTitle : String!
-    var sentDescription : String!
-    var sentImage : String!
-    var sentLatitude : String!
-    var sentLongitude : String!
-    
+
+    var landmark: Landmark?
+
     override func viewDidLoad() {
         super.viewDidLoad()
+        guard let landmark else { return }
 
-        // Do any additional setup after loading the view.
-        
-        self.navigationItem.title = sentTitle
-        
-        detailTitle.text = sentTitle
-        
-        detailDescription.text = sentDescription
-        detailImage.image = UIImage(named: sentImage)
-        
+        navigationItem.title = landmark.name
+        detailTitle.text = landmark.name
+        detailDescription.text = landmark.description
+        // Long descriptions scroll.
+        detailDescription.isSelectable = true
+        detailImage.image = UIImage(named: landmark.image)
+
         let span = MKCoordinateSpan(latitudeDelta: 0.005, longitudeDelta: 0.005)
-        let region = MKCoordinateRegion(center: CLLocationCoordinate2D(latitude: Double(sentLatitude)!, longitude: Double(sentLongitude)!), span: span)
-        detailMapView.setRegion(region, animated: true)
-        
-        let pinLocation : CLLocationCoordinate2D = CLLocationCoordinate2DMake(Double(sentLatitude)!, Double(sentLongitude)!)
-        
-        let pinAnnotation = MKPointAnnotation()
-        pinAnnotation.coordinate = pinLocation
-        pinAnnotation.title = sentTitle
-        
-        self.detailMapView.addAnnotation(pinAnnotation)
+        detailMapView.setRegion(MKCoordinateRegion(center: landmark.coordinate, span: span), animated: false)
+
+        let pin = MKPointAnnotation()
+        pin.coordinate = landmark.coordinate
+        pin.title = landmark.name
+        detailMapView.addAnnotation(pin)
     }
-    
-    
-    
+
+    /// Opens Apple Maps with directions to the landmark.
     @IBAction func directions(_ sender: Any) {
-        
-        UIApplication.shared.open(URL(string: "https://maps.apple.com/maps?daddr=\(Double(sentLatitude)!),\(Double(sentLongitude)!)")!, options: [:], completionHandler: nil)
-        
+        guard let landmark else { return }
+        let item = MKMapItem(placemark: MKPlacemark(coordinate: landmark.coordinate))
+        item.name = landmark.name
+        item.openInMaps(launchOptions: [MKLaunchOptionsDirectionsModeKey: MKLaunchOptionsDirectionsModeDefault])
     }
-    
-    /*
-    // MARK: - Navigation
-
-    // In a storyboard-based application, you will often want to do a little preparation before navigation
-    override func prepare(for segue: UIStoryboardSegue, sender: Any?) {
-        // Get the new view controller using segue.destination.
-        // Pass the selected object to the new view controller.
-    }
-    */
-
 }
