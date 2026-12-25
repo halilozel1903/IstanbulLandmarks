@@ -10,57 +10,57 @@
 		<key>Image</key>
 		<string>GalataTower</string>
 		<key>Description</key>
-		<string>The Galata Tower (Galata Kulesi in Turkish)  called Christea Turris (the Tower of Christ in Latin) by the Genoese is a medieval stone tower in the Galata/Karaköy quarter of Istanbul, Turkey, just to the north of the Golden Horn&apos;s junction with the Bosphorus. It is a high, cone-capped cylinder that dominates the skyline and offers a panoramic vista of Istanbul&apos;s historic peninsula and its environs.</string>
+		<string>The Galata Tower (Galata Kulesi) was built by the Genoese in 1348, who called it the Tower of Christ. The medieval stone tower stands in the Galata quarter, just north of the Golden Horn, and offers a panoramic view of the historic peninsula. It is a museum today.</string>
 		<key>Latitude</key>
-		<string>41.0256401</string>
+		<real>41.0256401</real>
 		<key>Longitude</key>
-		<string>28.9742134</string>
+		<real>28.9742134</real>
 	</dict>
 	<dict>
 		<key>Name</key>
-		<string>Maiden&apos;s Tower</string>
+		<string>Maiden's Tower</string>
 		<key>Address</key>
 		<string>Üsküdar Salacak Mevkii, 34668 Üsküdar/İstanbul</string>
 		<key>Image</key>
-		<string>Maiden&apos;s Tower</string>
+		<string>Maiden's Tower</string>
 		<key>Description</key>
-		<string>The Maiden&apos;s Tower (Turkish: Kız Kulesi), also known as Leander&apos;s Tower (Tower of Leandros) since the medieval Byzantine period, is a tower lying on a small islet located at the southern entrance of the Bosphorus strait 200 m (220 yd) from the coast of Üsküdar in Istanbul, Turkey.</string>
+		<string>The Maiden's Tower (Kız Kulesi), also known as Leander's Tower since the medieval Byzantine period, stands on a small islet at the southern entrance of the Bosphorus, 200 m from the coast of Üsküdar.</string>
 		<key>Latitude</key>
-		<string>41.0211376</string>
+		<real>41.0211376</real>
 		<key>Longitude</key>
-		<string>29.0040582</string>
+		<real>29.0040582</real>
 	</dict>
 	<dict>
 		<key>Name</key>
-		<string>The Hagia Sophia</string>
+		<string>Hagia Sophia</string>
 		<key>Address</key>
 		<string>Sultan Ahmet, Ayasofya Meydanı, 34122 Fatih/İstanbul</string>
 		<key>Image</key>
 		<string>TheHagiaSophia</string>
 		<key>Description</key>
-		<string>Hagia Sophia (Turkish: Ayasofya) is the former Greek Orthodox Christian patriarchal cathedral, later an Ottoman imperial mosque and now a museum (Ayasofya Müzesi) in Istanbul, Turkey. Built in AD 537 in the Middle Ages, it is famous for its massive dome. It was the world&apos;s largest building and an engineering marvel of its time. It is considered the epitome of Byzantine architecture and is said to have &quot;changed the history of architecture&quot;</string>
+		<string>Hagia Sophia (Ayasofya) was completed in 537 as the cathedral of Constantinople and is famous for its massive dome. It was the largest building in the world for centuries and is considered the epitome of Byzantine architecture. It became an Ottoman imperial mosque in 1453, a museum in 1934 and a mosque again in 2020.</string>
 		<key>Latitude</key>
-		<string>41.0085087</string>
+		<real>41.0085087</real>
 		<key>Longitude</key>
-		<string>28.9800099</string>
+		<real>28.9800099</real>
 	</dict>
 	<dict>
 		<key>Name</key>
-		<string>Suleymaniye Mosque</string>
+		<string>Süleymaniye Mosque</string>
 		<key>Address</key>
 		<string>Süleymaniye Mah, Sami Onar Cd, 34116 Fatih/İstanbul</string>
 		<key>Image</key>
 		<string>SuleymaniyeMosque</string>
 		<key>Description</key>
-		<string>The Süleymaniye Mosque (Turkish: Süleymaniye Camii) is an Ottoman imperial mosque located on the Third Hill of Istanbul, Turkey. The mosque was commissioned by Suleiman the Magnificent and designed by the imperial architect Mimar Sinan. An inscription specifies the foundation date as 1550 and the inauguration date as 1557. The mosque was built by the Ottoman sultan Suleyman ( 1520–1566) and the mosque was named after him. The mosque is located at the highest end of the city of Istanbul. It is designed to glorify the sultan</string>
+		<string>The Süleymaniye Mosque (Süleymaniye Camii) is an Ottoman imperial mosque on the Third Hill of Istanbul. It was commissioned by Suleiman the Magnificent and designed by the imperial architect Mimar Sinan. Its foundation dates from 1550 and it was inaugurated in 1557.</string>
 		<key>Latitude</key>
-		<string>41.0162901</string>
+		<real>41.0162901</real>
 		<key>Longitude</key>
-		<string>28.9637867</string>
+		<real>28.9637867</real>
 	</dict>
 	<dict>
 		<key>Name</key>
-		<string>Dolmabahce Palace</string>
+		<string>Dolmabahçe Palace</string>
 		<key>Address</key>
 		<string>Vişnezade, Dolmabahçe Cd, 34357 Beşiktaş/İstanbul</string>
 		<key>Image</key>
@@ -68,9 +68,9 @@
 		<key>Description</key>
 		<string>Dolmabahçe Palace (Turkish: Dolmabahçe Sarayı) located in the Beşiktaş district of Istanbul, Turkey, on the European coast of the Strait of Istanbul, served as the main administrative center of the Ottoman Empire from 1856 to 1887 and from 1909 to 1922 (Yıldız Palace was used in the interim period).</string>
 		<key>Latitude</key>
-		<string>41.038964</string>
+		<real>41.038964</real>
 		<key>Longitude</key>
-		<string>28.9995382</string>
+		<real>28.9995382</real>
 	</dict>
 </array>
 </plist>

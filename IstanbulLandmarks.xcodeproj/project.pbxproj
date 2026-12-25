@@ -8,6 +8,7 @@
 
 /* Begin PBXBuildFile section */
 		2929BDF523099AE800F9FA6F /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2929BDF423099AE800F9FA6F /* AppDelegate.swift */; };
+		A923AF323B11B3E8F15BF501 /* Landmark.swift in Sources */ = {isa = PBXBuildFile; fileRef = AF0338E792AB39C3E5C06F9D /* Landmark.swift */; };
 		2929BDFA23099AE800F9FA6F /* Main.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 2929BDF823099AE800F9FA6F /* Main.storyboard */; };
 		2929BDFC23099AEA00F9FA6F /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 2929BDFB23099AEA00F9FA6F /* Assets.xcassets */; };
 		2929BDFF23099AEA00F9FA6F /* LaunchScreen.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 2929BDFD23099AEA00F9FA6F /* LaunchScreen.storyboard */; };
@@ -20,6 +21,7 @@
 /* Begin PBXFileReference section */
 		2929BDF123099AE800F9FA6F /* IstanbulLandmarks.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = IstanbulLandmarks.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		2929BDF423099AE800F9FA6F /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift; sourceTree = "<group>"; };
+		AF0338E792AB39C3E5C06F9D /* Landmark.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Landmark.swift; sourceTree = "<group>"; };
 		2929BDF923099AE800F9FA6F /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/Main.storyboard; sourceTree = "<group>"; };
 		2929BDFB23099AEA00F9FA6F /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
 		2929BDFE23099AEA00F9FA6F /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/LaunchScreen.storyboard; sourceTree = "<group>"; };
@@ -61,6 +63,7 @@
 			isa = PBXGroup;
 			children = (
 				2929BDF423099AE800F9FA6F /* AppDelegate.swift */,
+				AF0338E792AB39C3E5C06F9D /* Landmark.swift */,
 				2929BE0623099BC900F9FA6F /* TableViewController.swift */,
 				2929BE0823099C3E00F9FA6F /* TableViewCell.swift */,
 				2951F893240C44CF00C84650 /* DetailViewController.swift */,
@@ -100,7 +103,7 @@
 			isa = PBXProject;
 			attributes = {
 				LastSwiftUpdateCheck = 1030;
-				LastUpgradeCheck = 1030;
+				LastUpgradeCheck = 2700;
 				ORGANIZATIONNAME = "Halil Özel";
 				TargetAttributes = {
 					2929BDF023099AE800F9FA6F = {
@@ -147,6 +150,7 @@
 			files = (
 				2929BE0923099C3E00F9FA6F /* TableViewCell.swift in Sources */,
 				2929BDF523099AE800F9FA6F /* AppDelegate.swift in Sources */,
+				A923AF323B11B3E8F15BF501 /* Landmark.swift in Sources */,
 				2929BE0723099BC900F9FA6F /* TableViewController.swift in Sources */,
 				2951F894240C44CF00C84650 /* DetailViewController.swift in Sources */,
 			);
@@ -225,7 +229,7 @@
 				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
 				GCC_WARN_UNUSED_FUNCTION = YES;
 				GCC_WARN_UNUSED_VARIABLE = YES;
-				IPHONEOS_DEPLOYMENT_TARGET = 12.4;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
 				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
 				MTL_FAST_MATH = YES;
 				ONLY_ACTIVE_ARCH = YES;
@@ -280,7 +284,7 @@
 				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
 				GCC_WARN_UNUSED_FUNCTION = YES;
 				GCC_WARN_UNUSED_VARIABLE = YES;
-				IPHONEOS_DEPLOYMENT_TARGET = 12.4;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
 				MTL_ENABLE_DEBUG_INFO = NO;
 				MTL_FAST_MATH = YES;
 				SDKROOT = iphoneos;
@@ -303,7 +307,7 @@
 				);
 				PRODUCT_BUNDLE_IDENTIFIER = com.halil.ozel.IstanbulLandmarks;
 				PRODUCT_NAME = "$(TARGET_NAME)";
-				SWIFT_VERSION = 5.0;
+				SWIFT_VERSION = 6.0;
 				TARGETED_DEVICE_FAMILY = "1,2";
 			};
 			name = Debug;
@@ -321,7 +325,7 @@
 				);
 				PRODUCT_BUNDLE_IDENTIFIER = com.halil.ozel.IstanbulLandmarks;
 				PRODUCT_NAME = "$(TARGET_NAME)";
-				SWIFT_VERSION = 5.0;
+				SWIFT_VERSION = 6.0;
 				TARGETED_DEVICE_FAMILY = "1,2";
 			};
 			name = Release;
